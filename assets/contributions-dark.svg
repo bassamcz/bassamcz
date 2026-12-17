@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="224" viewBox="0 0 760 224" role="img" aria-labelledby="title description">
-<title id="title">166 contributions in the last year</title>
-<desc id="description">bassamcz's GitHub contribution calendar from 2025-12-14 to 2026-12-16. Each square represents one day. A brief diagonal wave reveals the real GitHub contribution levels.</desc>
+<title id="title">170 contributions in the last year</title>
+<desc id="description">bassamcz's GitHub contribution calendar from 2025-12-14 to 2026-12-17. Each square represents one day. A brief diagonal wave reveals the real GitHub contribution levels.</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #9198a1; font-size: 10px; }
 .heading { fill: #e6edf3; font-size: 19px; font-weight: 600; }
@@ -9,7 +9,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 @media (prefers-reduced-motion: reduce) { .day { animation: none; } }
 </style>
 <rect width="760" height="224" rx="12" fill="#0d1117"/>
-<text class="heading" x="24" y="32">166 contributions in the last year</text>
+<text class="heading" x="24" y="32">170 contributions in the last year</text>
 <text x="24" y="48">@bassamcz</text>
 <text x="42" y="66">Dec</text><text x="81" y="66">Jan</text><text x="133" y="66">Feb</text><text x="185" y="66">Mar</text><text x="250" y="66">Apr</text><text x="302" y="66">May</text><text x="367" y="66">Jun</text><text x="419" y="66">Jul</text><text x="471" y="66">Aug</text><text x="536" y="66">Sep</text><text x="588" y="66">Oct</text><text x="640" y="66">Nov</text>
 <text x="13" y="97">Mon</text><text x="13" y="123">Wed</text><text x="13" y="149">Fri</text>
@@ -97,9 +97,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 <rect class="day" x="185" y="128" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:190px 133px;animation-delay:382.79999999999995ms"><title>2026-03-05: 0 contributions</title></rect>
 <rect class="day" x="185" y="141" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:190px 146px;animation-delay:418ms"><title>2026-03-06: 0 contributions</title></rect>
 <rect class="day" x="185" y="154" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:190px 159px;animation-delay:453.20000000000005ms"><title>2026-03-07: 3 contributions</title></rect>
-<rect class="day" x="198" y="76" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:203px 81px;animation-delay:264ms"><title>2026-03-08: 4 contributions</title></rect>
-<rect class="day" x="198" y="89" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:203px 94px;animation-delay:299.2ms"><title>2026-03-09: 4 contributions</title></rect>
-<rect class="day" x="198" y="102" width="10" height="10" rx="2" fill="#39d353" style="transform-origin:203px 107px;animation-delay:334.4ms"><title>2026-03-10: 10 contributions</title></rect>
+<rect class="day" x="198" y="76" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:203px 81px;animation-delay:264ms"><title>2026-03-08: 4 contributions</title></rect>
+<rect class="day" x="198" y="89" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:203px 94px;animation-delay:299.2ms"><title>2026-03-09: 4 contributions</title></rect>
+<rect class="day" x="198" y="102" width="10" height="10" rx="2" fill="#26a641" style="transform-origin:203px 107px;animation-delay:334.4ms"><title>2026-03-10: 10 contributions</title></rect>
 <rect class="day" x="198" y="115" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:203px 120px;animation-delay:369.6ms"><title>2026-03-11: 0 contributions</title></rect>
 <rect class="day" x="198" y="128" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:203px 133px;animation-delay:404.79999999999995ms"><title>2026-03-12: 0 contributions</title></rect>
 <rect class="day" x="198" y="141" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:203px 146px;animation-delay:440ms"><title>2026-03-13: 0 contributions</title></rect>
@@ -153,7 +153,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 <rect class="day" x="289" y="128" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:294px 133px;animation-delay:558.8ms"><title>2026-04-30: 0 contributions</title></rect>
 <rect class="day" x="289" y="141" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:294px 146px;animation-delay:594ms"><title>2026-05-01: 0 contributions</title></rect>
 <rect class="day" x="289" y="154" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:294px 159px;animation-delay:629.2ms"><title>2026-05-02: 0 contributions</title></rect>
-<rect class="day" x="302" y="76" width="10" height="10" rx="2" fill="#39d353" style="transform-origin:307px 81px;animation-delay:440ms"><title>2026-05-03: 15 contributions</title></rect>
+<rect class="day" x="302" y="76" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:307px 81px;animation-delay:440ms"><title>2026-05-03: 0 contributions</title></rect>
 <rect class="day" x="302" y="89" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:307px 94px;animation-delay:475.20000000000005ms"><title>2026-05-04: 0 contributions</title></rect>
 <rect class="day" x="302" y="102" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:307px 107px;animation-delay:510.4ms"><title>2026-05-05: 0 contributions</title></rect>
 <rect class="day" x="302" y="115" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:307px 120px;animation-delay:545.6ms"><title>2026-05-06: 0 contributions</title></rect>
@@ -169,9 +169,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 <rect class="day" x="315" y="154" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:320px 159px;animation-delay:673.2ms"><title>2026-05-16: 0 contributions</title></rect>
 <rect class="day" x="328" y="76" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:333px 81px;animation-delay:484ms"><title>2026-05-17: 5 contributions</title></rect>
 <rect class="day" x="328" y="89" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:333px 94px;animation-delay:519.2ms"><title>2026-05-18: 1 contributions</title></rect>
-<rect class="day" x="328" y="102" width="10" height="10" rx="2" fill="#26a641" style="transform-origin:333px 107px;animation-delay:554.4ms"><title>2026-05-19: 8 contributions</title></rect>
+<rect class="day" x="328" y="102" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:333px 107px;animation-delay:554.4ms"><title>2026-05-19: 8 contributions</title></rect>
 <rect class="day" x="328" y="115" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:333px 120px;animation-delay:589.6ms"><title>2026-05-20: 2 contributions</title></rect>
-<rect class="day" x="328" y="128" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:333px 133px;animation-delay:624.8ms"><title>2026-05-21: 4 contributions</title></rect>
+<rect class="day" x="328" y="128" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:333px 133px;animation-delay:624.8ms"><title>2026-05-21: 4 contributions</title></rect>
 <rect class="day" x="328" y="141" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:333px 146px;animation-delay:660ms"><title>2026-05-22: 0 contributions</title></rect>
 <rect class="day" x="328" y="154" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:333px 159px;animation-delay:695.2ms"><title>2026-05-23: 0 contributions</title></rect>
 <rect class="day" x="341" y="76" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:346px 81px;animation-delay:506ms"><title>2026-05-24: 0 contributions</title></rect>
@@ -195,7 +195,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 <rect class="day" x="367" y="128" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:372px 133px;animation-delay:690.8ms"><title>2026-06-11: 0 contributions</title></rect>
 <rect class="day" x="367" y="141" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:372px 146px;animation-delay:726ms"><title>2026-06-12: 0 contributions</title></rect>
 <rect class="day" x="367" y="154" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:372px 159px;animation-delay:761.2ms"><title>2026-06-13: 0 contributions</title></rect>
-<rect class="day" x="380" y="76" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:385px 81px;animation-delay:572ms"><title>2026-06-14: 1 contributions</title></rect>
+<rect class="day" x="380" y="76" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:385px 81px;animation-delay:572ms"><title>2026-06-14: 0 contributions</title></rect>
 <rect class="day" x="380" y="89" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:385px 94px;animation-delay:607.2ms"><title>2026-06-15: 0 contributions</title></rect>
 <rect class="day" x="380" y="102" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:385px 107px;animation-delay:642.4ms"><title>2026-06-16: 0 contributions</title></rect>
 <rect class="day" x="380" y="115" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:385px 120px;animation-delay:677.6ms"><title>2026-06-17: 0 contributions</title></rect>
@@ -238,7 +238,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 <rect class="day" x="445" y="141" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:450px 146px;animation-delay:858ms"><title>2026-07-24: 3 contributions</title></rect>
 <rect class="day" x="445" y="154" width="10" height="10" rx="2" fill="#39d353" style="transform-origin:450px 159px;animation-delay:893.2ms"><title>2026-07-25: 13 contributions</title></rect>
 <rect class="day" x="458" y="76" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:463px 81px;animation-delay:704ms"><title>2026-07-26: 0 contributions</title></rect>
-<rect class="day" x="458" y="89" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:463px 94px;animation-delay:739.2ms"><title>2026-07-27: 4 contributions</title></rect>
+<rect class="day" x="458" y="89" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:463px 94px;animation-delay:739.2ms"><title>2026-07-27: 4 contributions</title></rect>
 <rect class="day" x="458" y="102" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:463px 107px;animation-delay:774.4000000000001ms"><title>2026-07-28: 0 contributions</title></rect>
 <rect class="day" x="458" y="115" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:463px 120px;animation-delay:809.5999999999999ms"><title>2026-07-29: 0 contributions</title></rect>
 <rect class="day" x="458" y="128" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:463px 133px;animation-delay:844.8ms"><title>2026-07-30: 0 contributions</title></rect>
@@ -279,9 +279,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 <rect class="day" x="523" y="128" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:528px 133px;animation-delay:954.8ms"><title>2026-09-03: 0 contributions</title></rect>
 <rect class="day" x="523" y="141" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:528px 146px;animation-delay:990ms"><title>2026-09-04: 0 contributions</title></rect>
 <rect class="day" x="523" y="154" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:528px 159px;animation-delay:1025.2ms"><title>2026-09-05: 0 contributions</title></rect>
-<rect class="day" x="536" y="76" width="10" height="10" rx="2" fill="#39d353" style="transform-origin:541px 81px;animation-delay:836ms"><title>2026-09-06: 10 contributions</title></rect>
-<rect class="day" x="536" y="89" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:541px 94px;animation-delay:871.2ms"><title>2026-09-07: 1 contributions</title></rect>
-<rect class="day" x="536" y="102" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:541px 107px;animation-delay:906.4000000000001ms"><title>2026-09-08: 5 contributions</title></rect>
+<rect class="day" x="536" y="76" width="10" height="10" rx="2" fill="#26a641" style="transform-origin:541px 81px;animation-delay:836ms"><title>2026-09-06: 10 contributions</title></rect>
+<rect class="day" x="536" y="89" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:541px 94px;animation-delay:871.2ms"><title>2026-09-07: 0 contributions</title></rect>
+<rect class="day" x="536" y="102" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:541px 107px;animation-delay:906.4000000000001ms"><title>2026-09-08: 4 contributions</title></rect>
 <rect class="day" x="536" y="115" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:541px 120px;animation-delay:941.5999999999999ms"><title>2026-09-09: 0 contributions</title></rect>
 <rect class="day" x="536" y="128" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:541px 133px;animation-delay:976.8ms"><title>2026-09-10: 3 contributions</title></rect>
 <rect class="day" x="536" y="141" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:541px 146px;animation-delay:1012ms"><title>2026-09-11: 1 contributions</title></rect>
@@ -362,7 +362,7 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 <rect class="day" x="679" y="115" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:684px 120px;animation-delay:1183.6ms"><title>2026-11-25: 0 contributions</title></rect>
 <rect class="day" x="679" y="128" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:684px 133px;animation-delay:1218.8ms"><title>2026-11-26: 0 contributions</title></rect>
 <rect class="day" x="679" y="141" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:684px 146px;animation-delay:1254ms"><title>2026-11-27: 0 contributions</title></rect>
-<rect class="day" x="679" y="154" width="10" height="10" rx="2" fill="#26a641" style="transform-origin:684px 159px;animation-delay:1289.2ms"><title>2026-11-28: 8 contributions</title></rect>
+<rect class="day" x="679" y="154" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:684px 159px;animation-delay:1289.2ms"><title>2026-11-28: 8 contributions</title></rect>
 <rect class="day" x="692" y="76" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:697px 81px;animation-delay:1100ms"><title>2026-11-29: 0 contributions</title></rect>
 <rect class="day" x="692" y="89" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:697px 94px;animation-delay:1135.2ms"><title>2026-11-30: 0 contributions</title></rect>
 <rect class="day" x="692" y="102" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:697px 107px;animation-delay:1170.4ms"><title>2026-12-01: 0 contributions</title></rect>
@@ -380,8 +380,9 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; f
 <rect class="day" x="718" y="76" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:723px 81px;animation-delay:1144ms"><title>2026-12-13: 0 contributions</title></rect>
 <rect class="day" x="718" y="89" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:723px 94px;animation-delay:1179.2ms"><title>2026-12-14: 0 contributions</title></rect>
 <rect class="day" x="718" y="102" width="10" height="10" rx="2" fill="#161b22" style="transform-origin:723px 107px;animation-delay:1214.4ms"><title>2026-12-15: 0 contributions</title></rect>
-<rect class="day" x="718" y="115" width="10" height="10" rx="2" fill="#0e4429" style="transform-origin:723px 120px;animation-delay:1249.6ms"><title>2026-12-16: 2 contributions</title></rect>
-<text x="24" y="197">2025-12-14 to 2026-12-16</text>
+<rect class="day" x="718" y="115" width="10" height="10" rx="2" fill="#39d353" style="transform-origin:723px 120px;animation-delay:1249.6ms"><title>2026-12-16: 16 contributions</title></rect>
+<rect class="day" x="718" y="128" width="10" height="10" rx="2" fill="#006d32" style="transform-origin:723px 133px;animation-delay:1284.8ms"><title>2026-12-17: 8 contributions</title></rect>
+<text x="24" y="197">2025-12-14 to 2026-12-17</text>
 <text x="575" y="197">Less</text>
 <rect x="603" y="188" width="10" height="10" rx="2" fill="#161b22"/><rect x="616" y="188" width="10" height="10" rx="2" fill="#0e4429"/><rect x="629" y="188" width="10" height="10" rx="2" fill="#006d32"/><rect x="642" y="188" width="10" height="10" rx="2" fill="#26a641"/><rect x="655" y="188" width="10" height="10" rx="2" fill="#39d353"/>
 <text x="673" y="197">More</text>
