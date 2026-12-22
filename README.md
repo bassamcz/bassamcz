@@ -5,7 +5,7 @@ AI Automation & Analytics Engineer in Prague. I build tools that take the boring
 | Project | What it does | Result |
 |---|---|---|
 | [Golden Mayor](https://github.com/bassamcz/golden-mayor) | Gives AI your company's agreed definitions, so it stops guessing | Correct answers: from as low as 43% to as high as 100%, tested on 7 AI models |
-| [Defector](https://github.com/bassamcz/model-redteam) | Tricks AI models into breaking their rules, then builds guardrails | Successful attacks: 92% down to 21% |
+| [Defector](https://github.com/bassamcz/defector) | Tricks AI models into breaking their rules, then builds guardrails | Successful attacks: 92% down to 21% |
 | [Metric Watchdog](https://github.com/bassamcz/metric-watchdog) | Messages the owner when a business number looks wrong | Caught 94% of the problems I planted |
 
 [bassam.cz](https://bassam.cz) · [LinkedIn](https://www.linkedin.com/in/bassamcz)
